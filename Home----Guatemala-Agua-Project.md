@@ -1,4 +1,3 @@
-# Home &mdash; Guatemala Agua Project
 Join Salem Montessori School as we raise money to help two families living in Guatemala gain access to water.
 ***
 ### About the Agua Project
